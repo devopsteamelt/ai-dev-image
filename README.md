@@ -24,6 +24,10 @@ docker build --progress plain -t zeevb053/ai-dev:1.9-uv . 2>&1 |  tee res.txt
 docker push zeevb053/ai-dev:1.9-uv
 ~~~
 
+## Test the image
+~~~
+docker run --rm ai-dev-uv:1.9-uv bash -lc "python3 --version && uv --version && test ! -d /workspace/venv && echo 'OK: uv base image works and /workspace/venv does not exist'"
+~~~
 
 To run the docker  
 ~~~
