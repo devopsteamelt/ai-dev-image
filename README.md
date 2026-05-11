@@ -21,7 +21,7 @@ image. Project dependencies should be managed by each project with
 ## Docker build (in git bash)
 ~~~
 docker build --progress plain -t zeevb053/ai-dev:1.9-uv . 2>&1 |  tee res.txt
-docker push zeevb053/ai-dev:1.9
+docker push zeevb053/ai-dev:1.9-uv
 ~~~
 
 
